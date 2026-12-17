@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific ignores (brain-chip-sparse-model) ---
+# Generated model artifacts and sidecar results (regenerate with scripts/)
+models/
+*.h5
+
+# macOS
+.DS_Store
